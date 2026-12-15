@@ -5,23 +5,22 @@ Biomedical Informatics · Central South University
 
 ## About
 
-🔬 **研究方向**　循环肿瘤细胞 · 远端转移 · 肿瘤免疫<br>
-🧬 **研究方法**　CTC 富集 · 单细胞与空间转录组<br>
-🎯 **核心问题**　血管内皮与免疫细胞如何影响转移？
+🔬 **主要研究方向**　循环肿瘤细胞 · 远端转移 · 肿瘤免疫<br>
+🧬 **主要研究方法**　CTC 富集 · 单细胞与空间转录组<br>
+🎯 **核心科学问题**　血管内皮与免疫细胞如何影响转移？
 
 <details>
 <summary>研究进展与代表论文 · Selected papers</summary>
 
-我是中南大学生命科学学院生物医学信息系特聘副教授、硕士生导师，理学博士。我研究癌细胞从原发灶进入血液、穿过血管壁到形成转移灶的过程。我尤其关注来自同一原发灶的癌细胞，为什么在不同器官中会有不同的命运。
 
-**进入血管与血行存活**　我们在神经母细胞瘤中发现，TAC1–TACR1 信号会促使内皮细胞衰老，削弱血管屏障。通过肺腺癌患者的 CTC 和脑转移灶细胞配对分析及功能实验，我们还发现 CBX3 与 EP300 协同提高 GPX4 表达，帮助 CTC 抵抗铁死亡。<br>
+**进入血管与血行存活**　<br>
 [Cancer Letters · 2026](https://pubmed.ncbi.nlm.nih.gov/41985871/) · [Journal of Hematology & Oncology · 2026](https://pubmed.ncbi.nlm.nih.gov/41540451/)
 
-**器官特异性转移**　结直肠癌中高表达 PTPRO 和 ASCL2 的干细胞样癌细胞包含多个亚群，它们在肝脏和卵巢转移灶中的分布不同。在脑转移研究中，我们发现 CTC 分泌的 GPNMB 会破坏脑血管内皮细胞之间的紧密连接，削弱血脑屏障。<br>
+**器官特异性转移**　<br>
 [Gut · 2024](https://pubmed.ncbi.nlm.nih.gov/38050068/) · [Cancer Discovery · 2026](https://pubmed.ncbi.nlm.nih.gov/41973996/)
 
-**肿瘤免疫**　我们在结直肠癌中发现，一群分泌神经介素 B 的 CXCL13⁺ CD4⁺ T 细胞能诱导 NPSR1⁺ 肿瘤细胞衰老。肿瘤细胞增殖减慢，迁移和侵袭能力却增强了。<br>
-[Cancer Immunology Research · 2026](https://pubmed.ncbi.nlm.nih.gov/42029557/) · [研究示意图](https://liuxuefei99.github.io/#research)
+**肿瘤免疫**　<br>
+[Cancer Immunology Research · 2026](https://pubmed.ncbi.nlm.nih.gov/42029557/) 
 
 </details>
 
