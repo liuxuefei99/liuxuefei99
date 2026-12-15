@@ -1,4 +1,4 @@
-# Xuefei Liu · 刘雪飞 🍎
+# Xuefei Liu · 刘雪飞 
 
 **特聘副教授 · 硕士生导师**　[中南大学生命科学学院](https://faculty.csu.edu.cn/liuxuefei1/zh_CN/index.htm)<br>
 Biomedical Informatics · Central South University
@@ -25,22 +25,13 @@ Biomedical Informatics · Central South University
 </details>
 
 <details>
-<summary>Research in English · Cancer metastasis</summary>
-
-I study how circulating tumor cells (CTCs) survive in the bloodstream and colonize distant organs. I combine CTC enrichment with single-cell and spatial transcriptomics to examine how interactions with endothelial and immune cells influence that process.
-
-My work spans ferroptosis resistance in CTCs, the disruption of the blood–brain barrier by tumor-derived GPNMB, and the roles of CXCL13⁺ CD4⁺ T cells in metastasis. I aim to identify cell interactions that could help predict response to immunotherapy or offer ways to limit metastatic spread.
-
-</details>
-
-<details>
 <summary>教育经历与学术成果 · Background</summary>
 
 - 2022–2026　南方科技大学医学院 / 深圳市儿童医院，生物学博士
 - 2019–2022　中山大学肿瘤防治中心，基础医学硕士
 - 2015–2019　西南交通大学生命科学与工程学院，生物工程学士
 
-截至 2026 年 11 月，我已发表 SCI 论文 29 篇，其中以第一作者或通讯作者（含共同）发表 19 篇，申请发明专利 3 项。主持国家自然科学基金青年学生基础研究项目（博士研究生）1 项。
+已发表 SCI 论文 29 篇，其中以第一作者或通讯作者（含共同）发表 19 篇，申请发明专利 3 项。主持国家自然科学基金青年学生基础研究项目（博士研究生）1 项。
 
 [个人简介与教育经历](https://liuxuefei99.github.io/) · [代表论文与专利](https://liuxuefei99.github.io/#publications)
 
