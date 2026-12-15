@@ -23,8 +23,7 @@
 
 🎯 &nbsp; **Question** &emsp; How do vascular endothelial cells and immune cells shape metastasis?
 
-<details>
-<summary><strong>Selected publications</strong></summary>
+## Selected publications
 
 #### Vascular entry and survival in circulation
 
@@ -41,8 +40,6 @@
 #### Tumor immunity
 
 2026 &emsp; [Cancer Immunology Research](https://pubmed.ncbi.nlm.nih.gov/42029557/)
-
-</details>
 
 ## Knowledge & Code
 
