@@ -1,15 +1,15 @@
-<h1 align="center">Xuefei Liu</h1>
+<h1>Xuefei Liu （刘雪飞）</h1>
 
-<p align="center">
+<p>
   <strong>Specially Appointed Associate Professor</strong> &emsp; Master’s&nbsp;Supervisor
 </p>
 
-<p align="center">
+<p>
   Department of Biomedical Informatics<br>
   School of Life Sciences, <a href="https://faculty.csu.edu.cn/liuxuefei1/zh_CN/index.htm">Central South University</a>
 </p>
 
-<p align="center">
+<p>
   <a href="https://liuxuefei99.github.io/">Website</a> &nbsp; · &nbsp;
   <a href="https://liuxuefei99.github.io/#publications">Publications</a> &nbsp; · &nbsp;
   <a href="https://scholar.google.com/citations?user=WlfjtbwAAAAJ">Google Scholar</a>
