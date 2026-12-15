@@ -41,26 +41,6 @@
 
 2026 &emsp; [Cancer Immunology Research](https://pubmed.ncbi.nlm.nih.gov/42029557/)
 
-## Knowledge & Code
-
-### 📚 &nbsp; [PubPowerLiter](https://github.com/liuxuefei99/knowledge-base/tree/main/skills/pubpowerliter)
-
-How to archive a neuroblastoma paper and its supporting files.
-
-[Knowledge base](https://github.com/liuxuefei99/knowledge-base) &nbsp; · &nbsp; [Offline example](https://github.com/liuxuefei99/knowledge-base/tree/main/skills/pubpowerliter#%E7%A6%BB%E7%BA%BF%E7%A4%BA%E4%BE%8B)
-
-### 🧫 &nbsp; [FusionCell](https://github.com/liuxuefei99/FusionCell)
-
-Fusion of breast cancer cells with macrophages.
-
-[Single-cell analysis](https://github.com/liuxuefei99/FusionCell/blob/main/4.singlecell_analysis.R) &nbsp; · &nbsp; [Exome analysis](https://github.com/liuxuefei99/FusionCell/blob/main/5.Wes_analysis.R) &nbsp; · &nbsp; [Paper](https://pubmed.ncbi.nlm.nih.gov/41342370/)
-
-### 📊 &nbsp; [LungTSTS](https://github.com/liuxuefei99/LungTSTS)
-
-A gene expression score for tumor-specific T cells in lung cancer.
-
-[Analysis script](https://github.com/liuxuefei99/LungTSTS/blob/main/Analysis.R) &nbsp; · &nbsp; [Paper](https://pubmed.ncbi.nlm.nih.gov/38590880/)
-
 ## Contact
 
 ✉️ &nbsp; **[liuxf6@csu.edu.cn](mailto:liuxf6@csu.edu.cn)**
