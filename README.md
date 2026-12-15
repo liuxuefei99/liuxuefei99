@@ -1,7 +1,7 @@
 <h1>Xuefei Liu （刘雪飞）</h1>
 
 <p>
-  <strong>Specially Appointed Associate Professor</strong> &emsp; Master’s&nbsp;Supervisor
+  <strong>Associate Professor</strong> &emsp; Master’s&nbsp;Supervisor
 </p>
 
 <p>
