@@ -27,22 +27,16 @@
 
 #### Vascular entry and survival in circulation
 
-2026 &emsp; [Cancer Letters](https://pubmed.ncbi.nlm.nih.gov/41985871/)
-
-2026 &emsp; [Journal of Hematology & Oncology](https://pubmed.ncbi.nlm.nih.gov/41540451/)
+[Cancer Letters](https://pubmed.ncbi.nlm.nih.gov/41985871/)&nbsp;(2026) &nbsp; · &nbsp; [Journal of Hematology & Oncology](https://pubmed.ncbi.nlm.nih.gov/41540451/)&nbsp;(2026) &nbsp; · &nbsp; [Advanced&nbsp;Science](https://pubmed.ncbi.nlm.nih.gov/41311280/ "Nasopharyngeal carcinoma · FTO and vascular remodeling")&nbsp;(2026)
 
 #### Organ-specific metastasis
 
-2026 &emsp; [Cancer Discovery](https://pubmed.ncbi.nlm.nih.gov/41973996/)
-
-2024 &emsp; [Gut](https://pubmed.ncbi.nlm.nih.gov/38050068/)
+[Cancer Discovery](https://pubmed.ncbi.nlm.nih.gov/41973996/)&nbsp;(2026) &nbsp; · &nbsp; [Gut](https://pubmed.ncbi.nlm.nih.gov/38050068/)&nbsp;(2024)
 
 #### Tumor immunity
 
-2026 &emsp; [Cancer Immunology Research](https://pubmed.ncbi.nlm.nih.gov/42029557/)
+[Cancer Immunology Research](https://pubmed.ncbi.nlm.nih.gov/42029557/)&nbsp;(2026) &nbsp; · &nbsp; [Advanced&nbsp;Science](https://pubmed.ncbi.nlm.nih.gov/39258580/ "Thymic epithelial tumors · Metabolic interactions in organoids")&nbsp;(2024)
 
 ## Contact
 
-✉️ &nbsp; **[liuxf6@csu.edu.cn](mailto:liuxf6@csu.edu.cn)**
-
-[12231372@mail.sustech.edu.cn](mailto:12231372@mail.sustech.edu.cn) &emsp; [liter_frye@163.com](mailto:liter_frye@163.com)
+✉️ &nbsp; **[liuxf6@csu.edu.cn](mailto:liuxf6@csu.edu.cn)** &emsp; [12231372@mail.sustech.edu.cn](mailto:12231372@mail.sustech.edu.cn) &emsp; [liter_frye@163.com](mailto:liter_frye@163.com)
